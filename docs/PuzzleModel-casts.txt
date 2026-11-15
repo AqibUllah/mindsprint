@@ -1,0 +1,12 @@
+<?php
+
+// MERGE into your existing App\Models\Puzzle model. Do not replace existing casts.
+
+protected function casts(): array
+{
+    return [
+        // Keep your existing casts, including the encrypted casts for solution
+        // and solution_explanation, and add this JSON cast:
+        'engine_config' => 'array',
+    ];
+}
